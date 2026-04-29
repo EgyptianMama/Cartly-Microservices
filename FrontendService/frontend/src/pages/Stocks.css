@@ -1,0 +1,139 @@
+/* ===== Inventory / Stocks Page CSS ===== */
+.inventory-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.inventory-actions {
+  display: flex;
+  background: var(--sand);
+  padding: 6px;
+  border-radius: var(--radius-xl);
+  gap: 4px;
+}
+
+.tab-pill {
+  border: none;
+  background: transparent;
+  padding: 10px 20px;
+  border-radius: var(--radius-lg);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.tab-pill.active {
+  background: var(--white);
+  color: var(--terra);
+  box-shadow: var(--shadow-sm);
+}
+
+.inventory-content {
+  display: flex;
+  justify-content: center;
+}
+
+.inventory-table-card {
+  width: 100%;
+}
+
+.table-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.table-meta h3 {
+  font-size: 20px;
+}
+
+.count-badge {
+  background: var(--terra-pale);
+  color: var(--terra);
+  padding: 4px 12px;
+  border-radius: var(--radius-xl);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.ref-id {
+  color: var(--terra);
+  font-weight: 700;
+  font-family: 'Outfit', sans-serif;
+}
+
+.product-name-cell {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.price-cell {
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.inventory-form-card {
+  width: 100%;
+  max-width: 480px;
+}
+
+.form-header-small {
+  margin-bottom: 24px;
+}
+
+.form-header-small h3 {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.form-header-small p {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.max-w-sm {
+  max-width: 480px;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.empty-icon {
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .inventory-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .inventory-actions {
+    width: 100%;
+    overflow-x: auto;
+  }
+  
+  .tab-pill {
+    white-space: nowrap;
+    flex: 1;
+  }
+}

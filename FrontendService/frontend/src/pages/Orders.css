@@ -1,0 +1,38 @@
+/* ===== Orders Page CSS ===== */
+.orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.orders-actions {
+  display: flex;
+  background: var(--sand);
+  padding: 6px;
+  border-radius: var(--radius-xl);
+  gap: 4px;
+}
+
+.orders-content {
+  display: flex;
+  justify-content: center;
+}
+
+.orders-list-card {
+  width: 100%;
+}
+
+.order-form-card {
+  width: 100%;
+  max-width: 480px;
+}
+
+@media (max-width: 768px) {
+  .orders-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

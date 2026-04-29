@@ -1,0 +1,7 @@
+package com.project.OrderService.model.dto;
+
+import lombok.AllArgsConstructor; import lombok.Builder; import lombok.Data; import lombok.NoArgsConstructor;
+import java.time.Instant;
+
+@Data @AllArgsConstructor @NoArgsConstructor @Builder
+public class CartResponse { private String message; private Long orderId; private String stockName; private Instant orderTime; private String orderStatus; }

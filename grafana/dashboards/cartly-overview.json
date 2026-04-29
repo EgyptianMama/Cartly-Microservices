@@ -1,0 +1,42 @@
+{
+  "dashboard": {
+    "id": null,
+    "uid": "cartly-overview",
+    "title": "Cartly Microservices Overview",
+    "tags": ["cartly", "microservices"],
+    "timezone": "browser",
+    "panels": [
+      {
+        "title": "HTTP Request Rate",
+        "type": "timeseries",
+        "gridPos": {"h": 8, "w": 12, "x": 0, "y": 0},
+        "targets": [{"expr": "rate(http_server_requests_seconds_count[5m])", "legendFormat": "{{instance}} - {{uri}}"}],
+        "datasource": "Prometheus"
+      },
+      {
+        "title": "JVM Memory Usage",
+        "type": "timeseries",
+        "gridPos": {"h": 8, "w": 12, "x": 12, "y": 0},
+        "targets": [{"expr": "jvm_memory_used_bytes{area='heap'}", "legendFormat": "{{instance}}"}],
+        "datasource": "Prometheus"
+      },
+      {
+        "title": "HTTP Response Time (P95)",
+        "type": "timeseries",
+        "gridPos": {"h": 8, "w": 12, "x": 0, "y": 8},
+        "targets": [{"expr": "histogram_quantile(0.95, rate(http_server_requests_seconds_bucket[5m]))", "legendFormat": "{{instance}}"}],
+        "datasource": "Prometheus"
+      },
+      {
+        "title": "Active Threads",
+        "type": "gauge",
+        "gridPos": {"h": 8, "w": 12, "x": 12, "y": 8},
+        "targets": [{"expr": "jvm_threads_live_threads", "legendFormat": "{{instance}}"}],
+        "datasource": "Prometheus"
+      }
+    ],
+    "time": {"from": "now-1h", "to": "now"},
+    "refresh": "10s"
+  },
+  "overwrite": true
+}

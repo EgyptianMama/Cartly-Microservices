@@ -1,0 +1,6 @@
+# CartService Config
+spring:
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: 6379

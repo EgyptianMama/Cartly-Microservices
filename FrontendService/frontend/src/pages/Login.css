@@ -1,0 +1,157 @@
+/* ===== Login Page — Boutique Split UI ===== */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  background: var(--bg);
+}
+
+.login-container {
+  display: flex;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.login-visual {
+  flex: 1.2;
+  background: linear-gradient(rgba(44, 36, 24, 0.4), rgba(44, 36, 24, 0.6)), url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 80px;
+  color: var(--white);
+}
+
+.visual-content {
+  max-width: 440px;
+}
+
+.visual-content h1 {
+  font-size: 48px;
+  margin: 32px 0 16px;
+  line-height: 1.2;
+}
+
+.visual-content p {
+  font-size: 18px;
+  color: var(--stone);
+  line-height: 1.6;
+}
+
+.login-form-side {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background: var(--bg);
+}
+
+.login-form-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 40px;
+  background: var(--white);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+}
+
+.form-header {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.form-header h2 {
+  font-size: 28px;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.form-header p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.login-error {
+  background: #fdf0f0;
+  border: 1px solid var(--danger);
+  color: var(--danger);
+  padding: 12px;
+  border-radius: var(--radius);
+  margin-bottom: 24px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.login-submit {
+  width: 100%;
+  margin-top: 24px;
+  padding: 14px;
+  font-size: 16px;
+}
+
+.login-switch {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.login-switch span {
+  color: var(--text-muted);
+}
+
+.switch-link {
+  background: none;
+  border: none;
+  color: var(--terra);
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px 8px;
+  transition: all var(--transition);
+}
+
+.switch-link:hover {
+  color: var(--terra-dark);
+  text-decoration: underline;
+}
+
+.form-footer {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-light);
+  text-align: center;
+}
+
+.form-footer p {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.form-footer a {
+  color: var(--text-secondary);
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .login-visual {
+    display: none;
+  }
+  .login-form-side {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-form-side {
+    padding: 20px;
+  }
+  .login-form-card {
+    padding: 24px;
+    box-shadow: none;
+    border: none;
+    background: transparent;
+  }
+}
